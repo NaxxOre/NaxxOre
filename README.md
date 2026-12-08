@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-<i>“Before I leave this earth, 9 billion people will know my name through my creations.”</i>
+<i>“Before I leave this world, 9 billion people will know my name through my creations.”</i>
 </p>
 
 <p align="center">
