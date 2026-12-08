@@ -10,7 +10,11 @@
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&height=70&lines=Executing+Dreams+to+Change+the+World;The+World+Deserves+Somebody+Like+Me;Your+Enemy+Can%27t+Win+If+They+Fall+Asleep;Failure+Burns+Fat" alt="Typing quotes" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&height=70&lines=Executing+Dreams+to+Change+the+World;Your+Enemy+Can%27t+Win+If+They+Fall+Asleep;Failure+Burns+Fat" alt="Typing quotes" />
+</p>
+
+<p align="center">
+<i>“Before I leave this earth, 9 billion people will know my name through my creations.”</i>
 </p>
 
 <p align="center">
@@ -23,7 +27,6 @@
 </p>
 
 
-
 🧰 The toolbox
 Languages from my projects. Always room for something new.
 
@@ -33,6 +36,10 @@ Languages from my projects. Always room for something new.
 </a>
 </p>
 
+<br>
+
+
+
 🏆 Achievements
 The scoreboard so far.
 
@@ -40,6 +47,7 @@ The scoreboard so far.
 🥈 1st Runner-Up — Nova CTF · 2025
 🌏 Country Representative (Myanmar) — ASEAN Cyber SEA Game by the ASEAN-Japan Cybersecurity Capacity Building Centre (ajccbc), Thailand · 2025 & 2026
 🌏 Country Representative (Myanmar) — AI Safety Red Teaming Challenge, Singapore · 2026
+
 Certificates
 
 🎓 IT Professional Passport (IP) — ITPEC framework, administered by the Information-technology Promotion Agency (IPA), Japan
