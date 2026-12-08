@@ -22,25 +22,7 @@
 <a href="https://github.com/NaxxOre?tab=repositories">All repositories ↗</a>
 </p>
 
-<br>
 
-🚀 Selected builds
-The ones I'm loudest about. The rest are one scroll away.
-
-🧪 bloom-siem — the flagship. An AI-powered SIEM.
-🛡 firewall-apt-hub
-🎓 techbridgeacademy
-🤖 U-Bagyan-Ai-image-generator — AI image generator
-🎫 ctfticket_bot — CTF ticket bot
-✍️ penciler
-<!-- Want the fancy repo cards back instead of this list?
-The official github-readme-stats service was down (HTTP 503) on 2026-12-08,
-so the cards showed as broken images. When it recovers, swap this list for:
-<a href="https://github.com/NaxxOre/bloom-siem"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NaxxOre&repo=bloom-siem&theme=tokyonight&hide_border=true" alt="bloom-siem" /></a>
-(repeat per repo, wrapped in <p align="center">...</p>) -->
-
-More builds
-<br>
 
 🧰 The toolbox
 Languages from my projects. Always room for something new.
@@ -50,14 +32,6 @@ Languages from my projects. Always room for something new.
 <img src="https://skillicons.dev/icons?i=ts,py,js,php,html,css,nodejs,git,github,vscode&perline=10" alt="Tech stack" />
 </a>
 </p>
-
-<br>
-
-🎯 Now
-💼 At ZaySineTan — I ship features and I break them: web-app penetration testing for a live e-commerce platform in Yangon
-🎓 Final-year B.C.Tech. Cybersecurity at the University of Information Technology (UIT), Yangon — GPA 3.74 / 4.00
-🔬 Building Bloom SIEM — where AI meets the SOC
-<br>
 
 🏆 Achievements
 The scoreboard so far.
